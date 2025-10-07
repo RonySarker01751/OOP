@@ -1,0 +1,10 @@
+import java.util.Scanner;
+
+public class TestScanner {
+    public static void main(String[] args) {
+        Scanner writer = new Scanner(System.in);
+
+        int name = writer.nextInt();
+
+    }
+}
